@@ -1,0 +1,209 @@
+body {
+  font-family: "Nunito", Arial, sans-serif;
+}
+.thanh-dieu-huong {
+  background-color: #065f46;
+  padding: 3px;
+}
+.thanh-dieu-huong li {
+  list-style: none;
+  display: inline-block;
+  width: 32%;
+  text-align: center;
+}
+.thanh-dieu-huong a {
+  text-decoration: none;
+  color: #ecfdf5;
+}
+.thanh-dieu-huong a:hover {
+  padding: 10px 100px;
+  background-color: #047857;
+  border: 2px solid #d1fae5;
+  border-radius: 8px;
+}
+.bang-moi-vao {
+  background-image: url(https://thanhnien.vn/bat-chap-kho-khan-vi-covid-19-van-cuu-mang-cho-meo-cham-ca-thu-cung-cho-f0-1851390459.htm);
+  padding: 10px;
+  background-color: #d1fae5;
+  border: 2px solid #065f46;
+  margin: 10px 0px;
+  height: 100px;
+}
+.bang-moi-vao h1 {
+  text-align: center;
+  color: #047857;
+}
+.khoi-xep-chong {
+  border: 2px solid #065f46;
+  max-width: 1000px;
+  width: auto;
+  margin: 0 auto;
+  border-radius: 20px;
+  margin-top: -50px;
+  height: 100px;
+  background-color: white;
+}
+.khoi-xep-chong p {
+  text-align: center;
+}
+.khoi-xep-chong p:last-child {
+  opacity: 0.6;
+}
+.muc-luc-nhanh {
+  border: 2px solid #86efac;
+  background-color: #f0fdf4;
+  padding: 10px;
+  border-radius: 20px;
+  margin: 10px 0px;
+}
+.muc-luc-nhanh li,
+a {
+  color: #047857;
+}
+.muc-luc-nhanh p {
+  color: #065f46;
+  margin-left: 5px;
+}
+.quy-trinh img {
+  border-radius: 50%;
+  border: 3px solid #065f46;
+  outline: 2px dashed #d97706;
+  outline-offset: 5px;
+  margin-left: 10px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 30px;
+  margin-bottom: 15px;
+}
+.quy-trinh {
+  background-color: white;
+  border: 2px solid #94a3b8;
+  border-radius: 20px;
+  padding: 10px;
+}
+.quy-trinh span {
+  padding: 10px;
+  display: inline-block;
+  width: 29%;
+  text-align: center;
+  background-color: #fef3c7;
+  border: 2px solid #d97706;
+  color: #d97706;
+  border-radius: 10px;
+  margin-left: 20px;
+}
+.quy-trinh h2 {
+  margin-left: 5px;
+}
+.quy-trinh ul {
+  display: inline-block;
+  vertical-align: middle;
+  width: 60%;
+}
+.lien-he {
+  background-color: #065f46;
+  color: #f0fdf4;
+  padding: 10px;
+  margin-top: 10px;
+}
+.lien-he a {
+  color: #f0fdf4;
+}
+.lien-he p:last-child {
+  text-align: center;
+}
+.lien-he p:first-child {
+  margin-left: 10px;
+}
+h1 {
+  text-align: center;
+  color: #047857;
+}
+.bang-cac-be-meo th,
+td {
+  text-align: center;
+  border: 1px solid black;
+  padding: 5px;
+}
+.bang-cac-be-meo {
+  margin: 0 auto;
+}
+.bang-cac-be-meo thead {
+  background-color: #065f46;
+  color: #f0fdf4;
+}
+.bang-cac-be-meo thead tr:nth-child(2) {
+  background-color: #047857;
+}
+.bang-cac-be-meo td {
+  background-color: #d1fae5;
+}
+.bang-cac-be-meo tfoot td {
+  background-color: #e2e8f0;
+  color: #475569;
+  font-style: italic;
+}
+.bang-cac-be-meo {
+  border-collapse: collapse;
+}
+#be-bong:target td {
+  background-color: #fef3c7;
+  color: #d97706;
+  font-weight: bold;
+}
+#be-vang:target td {
+  background-color: #fef3c7;
+  color: #d97706;
+  font-weight: bold;
+}
+#be-muc:target td {
+  background-color: #fef3c7;
+  color: #d97706;
+  font-weight: bold;
+}
+#be-sua:target td {
+  background-color: #fef3c7;
+  color: #d97706;
+  font-weight: bold;
+}
+.thanh-dieu-huong-cuoi-trang {
+  text-align: center;
+  margin-top: 50px;
+}
+.block {
+  display: inline-block;
+  vertical-align: middle;
+  width: 30%;
+  background-color: #fef3c7;
+  border: 2px solid #065f46;
+  margin-left: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+.div2 {
+  outline: 2px dashed #d97706;
+  outline-offset: 5px;
+}
+.thong-tin-ck {
+  text-align: center;
+  background-color: #065f46;
+  padding: 10px;
+  margin-top: 20px;
+  color: #86efac;
+  border-radius: 10px;
+}
+.thong-tin-ck p:first-child {
+  margin-bottom: 40px;
+  margin-top: -1px;
+}
+.thong-tin-ck p:not(:first-child) {
+  line-height: 5px;
+}
+.video {
+  text-align: center;
+  background-color: #d7e3f3;
+  border: 2px solid #94a3b8;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
